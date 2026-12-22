@@ -6,6 +6,9 @@ body{
     background-color: #001086;
 
 }
+img.lado{
+    float: right;
+}
 main{
     background-color: #ffffff;
     width: 500px;
